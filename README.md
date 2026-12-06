@@ -1,5 +1,8 @@
 # YE·ATLAS — İzmir Yenilenebilir Enerji Uygunluk Atlası
 
+<img width="792" height="336" alt="izmir_banner" src="https://github.com/user-attachments/assets/515f99a1-dcba-4496-ab37-0ceb0ee5feca" />
+
+
 YE·ATLAS, İzmir genelindeki **GES (Güneş Enerjisi Santrali)** ve **RES (Rüzgâr Enerjisi Santrali)** kurulumuna en uygun alanları belirlemek, analiz etmek ve raporlamak amacıyla geliştirilmiş, **AHP (Analitik Hiyerarşi Süreci)** tabanlı bir mekânsal karar destek sistemidir.
 
 Proje; coğrafi bilgi sistemleri (CBS) veri katmanlarını, çok kriterli mekânsal analizleri ve anlık hava tahminlerini tek bir modern web uygulamasında bir araya getirir. İzmir Büyükşehir Belediyesi İklim Değişikliği ve Temiz Enerji Şube Müdürlüğü'nün yöneticileri ve analistleri hedef kullanıcı olarak alınarak tasarlanmıştır.
